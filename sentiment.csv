@@ -1,0 +1,123 @@
+text,sentiment
+I love this product,positive
+This is amazing,positive
+Excellent service,positive
+Very happy with the purchase,positive
+Outstanding quality,positive
+Highly recommended,positive
+Fantastic experience,positive
+This is wonderful,positive
+I am very satisfied,positive
+Great job,positive
+You are so good,positive
+Well done,positive
+Brilliant work,positive
+Awesome product,positive
+I like this a lot,positive
+This made my day,positive
+Very useful and effective,positive
+Best purchase ever,positive
+Superb experience,positive
+Everything is perfect,positive
+I am delighted,positive
+This is excellent,positive
+Good quality product,positive
+Amazing support team,positive
+Very impressive,positive
+I hate this product,negative
+Worst experience ever,negative
+Very disappointing,negative
+Not good at all,negative
+Terrible quality,negative
+I am unhappy,negative
+Waste of money,negative
+Poor service,negative
+This is awful,negative
+Very bad experience,negative
+I regret buying this,negative
+Completely useless,negative
+Extremely dissatisfied,negative
+This is the worst,negative
+Bad customer support,negative
+Not worth it,negative
+I dislike this,negative
+Horrible product,negative
+Very frustrating,negative
+I am disappointed,negative
+Pathetic performance,negative
+This made me angry,negative
+The quality is poor,negative
+Really bad product,negative
+I would not recommend it,negative
+It is okay,neutral
+Average product,neutral
+Nothing special,neutral
+The product is fine,neutral
+It works as expected,neutral
+Neither good nor bad,neutral
+Acceptable quality,neutral
+Just average,neutral
+No strong opinion,neutral
+It is decent,neutral
+Today is Monday,neutral
+Today is Tuesday,neutral
+Today is Wednesday,neutral
+Today is Thursday,neutral
+Today is Friday,neutral
+I have a laptop,neutral
+I have a mobile phone,neutral
+I have a notebook,neutral
+I have a computer,neutral
+I have a pen,neutral
+The book is on the table,neutral
+The fan is running,neutral
+The room has two windows,neutral
+The meeting starts at 10 AM,neutral
+The train arrives at 5 PM,neutral
+The bus is late today,neutral
+I live in Hyderabad,neutral
+I went to school yesterday,neutral
+I am sitting in a chair,neutral
+The sky is blue,neutral
+The weather is normal today,neutral
+The file has been saved,neutral
+The lesson ended early,neutral
+The store opens at 8 AM,neutral
+The package arrived today,neutral
+The road is busy,neutral
+I watched a video,neutral
+The water is cold,neutral
+This is a pen,neutral
+This is a notebook,neutral
+I don't eat mangoes,neutral
+I am using a computer,neutral
+The document contains information,neutral
+The application is installed,neutral
+The class begins at 9 AM,neutral
+My phone is on the desk,neutral
+The light is switched on,neutral
+I completed the task,neutral
+The project contains three files,neutral
+The report has been submitted,neutral
+The service was fantastic,positive
+The movie was fantastic,positive
+The food was fantastic,positive
+The service was excellent,positive
+The service was amazing,positive
+I am feeling great,positive
+I am very happy today,positive
+The performance was outstanding,positive
+The results are excellent,positive
+The support team was helpful,positive
+
+The service was horrible,negative
+The movie was horrible,negative
+The food was horrible,negative
+The service was terrible,negative
+The service was very bad,negative
+I am very upset,negative
+The results were disappointing,negative
+The performance was poor,negative
+This application is useless,negative
+I regret using this service,negative
+
